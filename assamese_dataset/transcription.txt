@@ -1,0 +1,100 @@
+aha_01.wav|aha
+aha_02.wav|aha
+aha_03.wav|aha
+aha_04.wav|aha
+aha_05.wav|aha
+aha_06.wav|aha
+aha_07.wav|aha
+aha_08.wav|aha
+aha_09.wav|aha
+aha_10.wav|aha
+bhal_01.wav|bhal
+bhal_02.wav|bhal
+bhal_03.wav|bhal
+bhal_04.wav|bhal
+bhal_05.wav|bhal
+bhal_06.wav|bhal
+bhal_07.wav|bhal
+bhal_08.wav|bhal
+bhal_09.wav|bhal
+bhal_10.wav|bhal
+bidyaloy_01.wav|bidyaloy
+bidyaloy_02.wav|bidyaloy
+bidyaloy_03.wav|bidyaloy
+bidyaloy_04.wav|bidyaloy
+bidyaloy_05.wav|bidyaloy
+bidyaloy_06.wav|bidyaloy
+bidyaloy_07.wav|bidyaloy
+bidyaloy_08.wav|bidyaloy
+bidyaloy_09.wav|bidyaloy
+bidyaloy_10.wav|bidyaloy
+bondhu_01.wav|bondhu
+bondhu_02.wav|bondhu
+bondhu_03.wav|bondhu
+bondhu_04.wav|bondhu
+bondhu_05.wav|bondhu
+bondhu_06.wav|bondhu
+bondhu_07.wav|bondhu
+bondhu_08.wav|bondhu
+bondhu_09.wav|bondhu
+bondhu_10.wav|bondhu
+dhonyobad _01.wav|dhonyobad 
+dhonyobad _02.wav|dhonyobad 
+dhonyobad _03.wav|dhonyobad 
+dhonyobad _04.wav|dhonyobad 
+dhonyobad _05.wav|dhonyobad 
+dhonyobad _06.wav|dhonyobad 
+dhonyobad _07.wav|dhonyobad 
+dhonyobad _08.wav|dhonyobad 
+dhonyobad _09.wav|dhonyobad 
+dhonyobad _10.wav|dhonyobad 
+ghor_01.wav|ghor
+ghor_02.wav|ghor
+ghor_03.wav|ghor
+ghor_04.wav|ghor
+ghor_05.wav|ghor
+ghor_06.wav|ghor
+ghor_07.wav|ghor
+ghor_08.wav|ghor
+ghor_09.wav|ghor
+ghor_10.wav|ghor
+jao_01.wav|jao
+jao_02.wav|jao
+jau_03.wav|jao
+jau_04.wav|jao
+jau_05.wav|jao
+jau_06.wav|jao
+jau_07.wav|jao
+jau_08.wav|jao
+jau_09.wav|jao
+jau_10.wav|jao
+khao_01.wav|khao
+khao_02.wav|khao
+khao_03.wav|khao
+khao_04.wav|khao
+khao_05.wav|khao
+khao_06.wav|khao
+khao_07.wav|khao
+khao_08.wav|khao
+khao_09.wav|khao
+khao_10.wav|khao
+nomoskar_01.wav|nomoskar
+nomoskar_02.wav|nomoskar
+nomoskar_03.wav|nomoskar
+nomoskar_04.wav|nomoskar
+nomoskar_05.wav|nomoskar
+nomoskar_06.wav|nomoskar
+nomoskar_07.wav|nomoskar
+nomoskar_08.wav|nomoskar
+nomoskar_09.wav|nomoskar
+nomoskar_10.wav|nomoskar
+pani_01.wav|pani
+pani_02.wav|pani
+pani_03.wav|pani
+pani_04.wav|pani
+pani_05.wav|pani
+pani_06.wav|pani
+pani_07.wav|pani
+pani_08.wav|pani
+pani_09.wav|pani
+pani_10.wav|pani

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+uploaded.wav
+uploaded.webm
+test_recording.wav
+
+training/whisper-assamese/
+training/whisper-assamese/checkpoint-50/
+training/whisper-assamese/checkpoint-100/
+
+.venv/
+venv/
+
+.vscode/

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Assamese Speech Recognizer</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Segoe UI, sans-serif;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+
+            background:linear-gradient(
+                135deg,
+                #1e3c72,
+                #2a5298
+            );
+        }
+
+        .card{
+            background:white;
+            width:500px;
+            padding:40px;
+            border-radius:20px;
+
+            text-align:center;
+
+            box-shadow:
+            0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        h1{
+            color:#1e3c72;
+            margin-bottom:25px;
+        }
+
+        input[type=file]{
+            margin:20px 0;
+        }
+
+        button{
+            background:#1e3c72;
+            color:white;
+
+            border:none;
+            padding:12px 30px;
+
+            border-radius:10px;
+
+            cursor:pointer;
+
+            font-size:16px;
+        }
+
+        button:hover{
+            background:#2a5298;
+        }
+
+        .result{
+            margin-top:30px;
+
+            background:#f4f7ff;
+
+            padding:20px;
+
+            border-radius:10px;
+
+            border-left:6px solid #1e3c72;
+        }
+
+        .prediction{
+            font-size:30px;
+            font-weight:bold;
+            color:#1e3c72;
+        }
+
+    </style>
+<script src="/static/recorder.js"></script>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🎤 Assamese Speech Recognizer</h1>
+
+<button type="button"
+onclick="startRecording()">
+🎤 Start Recording
+</button>
+
+<br><br>
+
+<button type="button"
+onclick="stopRecording()">
+⏹ Stop Recording
+</button>
+
+<br><br>
+
+<p id="status">
+Ready
+</p>
+
+<br>
+
+<audio
+    id="audioPlayer"
+    controls
+    style="display:none; width:100%;">
+</audio>
+
+<br>
+
+<form action="/predict" method="post" enctype="multipart/form-data">
+
+<input type="file" id="audio" name="audio" required>
+
+<br>
+
+<button type="submit">
+Predict
+</button>
+
+</form>
+
+{% if prediction %}
+
+<div class="result">
+
+<h2>Recognition Result</h2>
+
+<br>
+
+<p style="font-size:18px;">
+✅ Predicted Word
+</p>
+
+<div class="prediction">
+{{ prediction }}
+</div>
+
+</div>
+
+{% endif %}
+
+</div>
+
+</body>
+</html>
